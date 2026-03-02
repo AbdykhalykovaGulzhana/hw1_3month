@@ -1,0 +1,16 @@
+.traffic-light {
+    width: 100px;
+    background: grey;
+    padding: 10px;
+    border-radius: 8px;
+}
+.light {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: slategray;
+    margin: 10px auto;
+}
+#text {
+
+}
